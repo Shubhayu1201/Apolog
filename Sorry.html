@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>I'm Sorry 🥺</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Lora', serif;
+            -webkit-tap-highlight-color: transparent;
+            /* Soft romantic gradient background */
+            background: linear-gradient(135deg, #fff1f2 0%, #fdf2f8 50%, #f3e8ff 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .handwriting {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3rem;
+        }
+
+        .card-container {
+            background-color: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            max-width: 450px;
+            width: 100%;
+            z-index: 10;
+        }
+
+        /* Custom Theme Buttons */
+        .btn-rose {
+            background-color: #fb7185;
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        .btn-rose:hover {
+            background-color: #f43f5e;
+            color: white;
+            transform: scale(1.05);
+            box-shadow: 0 10px 15px -3px rgba(251, 113, 133, 0.4);
+        }
+
+        .btn-emerald {
+            background-color: #34d399;
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        .btn-emerald:hover {
+            background-color: #10b981;
+            color: white;
+            transform: scale(1.1);
+            box-shadow: 0 10px 15px -3px rgba(52, 211, 153, 0.4);
+        }
+
+        /* Animations */
+        .fade-in {
+            animation: fadeIn 0.8s ease-in-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .bounce-soft {
+            animation: bounceSoft 2s infinite;
+        }
+
+        @keyframes bounceSoft {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-12px);
+            }
+        }
+
+        .pulse-soft {
+            animation: pulseSoft 2s infinite;
+        }
+
+        @keyframes pulseSoft {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        /* Floating hearts for the final screen */
+        .heart {
+            position: absolute;
+            font-size: 2rem;
+            opacity: 0;
+            animation: floatUp 4s linear infinite;
+            z-index: 0;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(100vh) scale(0.5);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100px) scale(1.2);
+                opacity: 0;
+            }
+        }
+
+        .btn-fixed-width {
+            width: 120px;
+        }
+    </style>
+</head>
+
+<body class="d-flex align-items-center justify-content-center m-0 p-3">
+
+    <!-- Container for all steps -->
+    <div class="card-container rounded-4 shadow-lg p-4 p-md-5 text-center position-relative" id="cardContainer">
+
+        <!-- Step 1: The Hook -->
+        <div id="step1" class="fade-in">
+            <div class="display-1 mb-4 bounce-soft">💌</div>
+            <h1 class="fw-bold text-dark mb-3 handwriting">Hey...</h1>
+            <p class="text-secondary mb-4 fs-6">
+                I wanted to make this for you. I thought flowers would work better, but that didn't work out well, so I have something I need to tell you.
+            </p>
+            <p class="text-secondary mb-4 fs-5 fw-bold">Will you open this, please?</p>
+            <button onclick="goToStep(2)" class="btn btn-rose rounded-pill py-2 px-5 fw-bold shadow-sm pulse-soft">
+                Open
+            </button>
+        </div>
+
+        <!-- Step 2: The Admission -->
+        <div id="step2" class="d-none">
+            <div class="display-1 mb-3">🥺</div>
+            <h1 class="fw-bold text-dark mb-3 handwriting">I messed up...</h1>
+            <div class="text-secondary mb-4 fs-6 lh-lg text-start px-2">
+                <p>
+                    I know things haven't been great, and I'm genuinely sorry for everything I did. I hate that I made you upset, I hate myself for saying things like this.
+                </p>
+                <p>
+                    Kintu bissas koro aami tomar theke onekta attached, aar eita jiboneo kom hobe naa, aar eita jiboneo chole jabe naa. I just want to make things right between us. You have become my everything, aar etao sotti je I want to make things official with you... kintu nijer e dos e aami ei situation e.
+                </p>
+                <p class="mb-0 fw-bold text-dark text-center">
+                    Tumi aamae aar ek baar bhalobaso, just aar ek baar taarpor dekho... aami tomar trust ta ei baar ruin hote ek baaro debo na.
+                </p>
+            </div>
+            <button onclick="goToStep(3)" class="btn btn-rose rounded-pill py-2 px-4 fw-bold shadow-sm mt-2">
+                Next &rarr;
+            </button>
+        </div>
+
+        <!-- Step 3: The Value -->
+        <div id="step3" class="d-none">
+            <div class="display-1 mb-3">🩹</div>
+            <h1 class="fw-bold text-dark mb-3 handwriting">You mean everything</h1>
+            <div class="text-secondary mb-4 fs-6 lh-lg text-start px-2">
+                <p>
+                    Our relationship is so important to me, and I promise to do better. I don't want to lose you and what we have over this, cause you are the best thing that has ever happened to me, and I want to be the best for you. 
+                </p>
+                <p>
+                    I know I have a lot to work on, but I'm committed to making things right and showing you how much I care. I love you so much and I hope we can get through this together.
+                </p>
+                <p>
+                    Just ei baar er jonno mene jao, aar aami tomar kache promise kori je aami aar ek baaro ei situation aaste debo na. This one month has made me realize how much I care about you and how much I want to be with you. I hope we can move past this and continue building something beautiful together.
+                </p>
+            </div>
+            <button onclick="goToStep(4)" class="btn btn-rose rounded-pill py-2 px-4 fw-bold shadow-sm mt-2">
+                Next &rarr;
+            </button>
+        </div>
+
+        <!-- Step 4: The Ask (Interactive) -->
+        <div id="step4" class="d-none d-flex flex-column justify-content-center" style="min-height: 250px;">
+            <div class="display-1 mb-3">👉👈</div>
+            <h1 class="fw-bold text-dark mb-4 handwriting">Will you please forgive this dumb boy a last time and let him be yours?!</h1>
+
+            <div class="d-flex justify-content-center gap-3 w-100 mt-2">
+                <!-- Yes Button -->
+                <button onclick="showSuccess()" class="btn btn-emerald rounded-pill py-2 fw-bold shadow-sm btn-fixed-width">
+                    Yes
+                </button>
+
+                <!-- No Button -->
+                <button onclick="showNoMessage()" id="noBtn" class="btn btn-secondary rounded-pill py-2 fw-bold shadow-sm btn-fixed-width">
+                    No
+                </button>
+            </div>
+        </div>
+
+        <!-- Step No Message -->
+        <div id="stepNo" class="d-none flex-column justify-content-center" style="min-height: 250px;">
+            <div class="display-1 mb-3">💔</div>
+            <h1 class="fw-bold text-dark mb-4 handwriting">I understand...</h1>
+            <div class="text-secondary mb-4 fs-6 lh-lg text-start px-2">
+                <p>
+                    I know saying sorry doesn't fix everything instantly. Take all the time you need...
+                </p>
+                <p>
+                    Bass aamae chere jeo naaa... aar aami nijer e dos e aami ei situation e. Tumi aamae aar ek baar bhalobaso, just aar ek baar taarpor dekho...
+                </p>
+                <p class="mb-0 fw-bold text-dark text-center">
+                    Aami tomar trust ta ei baar sotti sotti ruin hote debo na.
+                </p>
+            </div>
+            <button onclick="goToStep(4)" class="btn btn-outline-secondary rounded-pill py-2 px-4 fw-bold shadow-sm mt-3">
+                &larr; Back
+            </button>
+        </div>
+
+        <!-- Step 5: Success / Happy Ending -->
+        <div id="step5" class="d-none">
+            <div class="display-1 mb-3 bounce-soft">❤️</div>
+            <h1 class="fw-bold text-success mb-3 handwriting" style="font-size: 3.5rem;">Thank You!</h1>
+            <p class="text-secondary mb-4 fs-5">
+                You're the best. I promise I'll make it up to you! Let's get past this and smile again. Cause you are perfect and I love you so much. I hope we can continue building something beautiful together.
+            </p>
+            <p class="handwriting text-danger mb-0 mt-4 bounce-soft" style="font-size: 2.5rem;">I love you!</p>
+        </div>
+
+    </div>
+
+    <!-- Container for floating hearts -->
+    <div id="heartsContainer" class="position-fixed top-0 start-0 w-100 h-100 pe-none z-0" style="overflow: hidden;"></div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Navigation Logic
+        function goToStep(stepNum) {
+            // Hide all steps using Bootstrap's d-none
+            for (let i = 1; i <= 5; i++) {
+                const el = document.getElementById(`step${i}`);
+                if (el) {
+                    el.classList.add('d-none');
+                    el.classList.remove('fade-in');
+                    // Remove flex classes from step 4 if we're hiding it
+                    if (i === 4) el.classList.remove('d-flex');
+                }
+            }
+
+            const stepNo = document.getElementById('stepNo');
+            if (stepNo) {
+                stepNo.classList.add('d-none');
+                stepNo.classList.remove('fade-in');
+                stepNo.classList.remove('d-flex');
+            }
+
+            // Show target step
+            const target = stepNum === 'No' ? document.getElementById('stepNo') : document.getElementById(`step${stepNum}`);
+            if (target) {
+                target.classList.remove('d-none');
+                // Restore flex classes for step 4 and stepNo
+                if (stepNum === 4 || stepNum === 'No') target.classList.add('d-flex');
+
+                // Small delay to ensure the animation triggers
+                setTimeout(() => {
+                    target.classList.add('fade-in');
+                }, 10);
+            }
+        }
+
+        function showNoMessage() {
+            goToStep('No');
+        }
+
+        // Success Screen Logic
+        function showSuccess() {
+            goToStep(5);
+            createFloatingHearts();
+        }
+
+        function createFloatingHearts() {
+            const container = document.getElementById('heartsContainer');
+            const hearts = ['❤️', '💖', '💕', '💗', '💓'];
+
+            // Create a burst of hearts
+            for (let i = 0; i < 30; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.className = 'heart';
+                    heart.innerText = hearts[Math.floor(Math.random() * hearts.length)];
+
+                    // Random horizontal position
+                    heart.style.left = `${Math.random() * 100}vw`;
+
+                    // Random size and animation duration
+                    const size = Math.random() * 1.5 + 1; // 1rem to 2.5rem
+                    heart.style.fontSize = `${size}rem`;
+                    heart.style.animationDuration = `${Math.random() * 3 + 3}s`; // 3s to 6s
+
+                    container.appendChild(heart);
+
+                    // Remove the element after animation ends to keep DOM clean
+                    setTimeout(() => {
+                        heart.remove();
+                    }, 6000);
+                }, i * 150); // Stagger the creation
+            }
+        }
+    </script>
+</body>
+
+</html>
